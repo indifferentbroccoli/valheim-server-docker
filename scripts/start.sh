@@ -50,7 +50,7 @@ fi
 if [ "${NO_MAP}" = "true" ]; then
     MODIFIERS+=("-setkey nomap")
 fi
-### KEYS:
+
 # If PLAYER_EVENTS is set to true, add -setkey playerevents to the server start command
 if [ "${PLAYER_EVENTS}" = "true" ]; then
     MODIFIERS+=("-setkey playerevents")
