@@ -18,15 +18,14 @@ else
     PUBLIC=0
 fi
 
-# A bit of a misnomer, as may contain a preset, modifier and keys
 # If there are any modifiers set, add them to the server start command
 MODIFIERS=()
-### PRESET:
+
 # Not a modifier, but a set of them. If set, it should be before any modifiers and keys
 if [ -n "${SERVER_PRESET}" ] ; then
     MODIFIERS+=("-preset ${SERVER_PRESET}")
 fi
-### MODIFIERS:
+
 # Modifier Combat
 if [ -n "${MODIFIER_COMBAT}" ]; then
     MODIFIERS+=("-modifier combat ${MODIFIER_COMBAT}")
