@@ -170,7 +170,7 @@ fi
     -backupshort "${BACKUPS_SHORT}" \
     -backuplong "${BACKUPS_LONG}" \
     "${CROSSPLAY}" \
-    -simulationdistance "${SIMULATION_DISTANCE:-2}"
+    -simulationdistance "${SIMULATION_DISTANCE:-2}" \
     ${MODIFIERS[@]} \
     -nographics \
     -batchmode

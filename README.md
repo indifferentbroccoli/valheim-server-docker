@@ -107,7 +107,7 @@ docker run -d \
 | MODS               | Comma separated list of [Thunderstore](https://thunderstore.io/c/valheim/) or [Hexium](https://valheim.hexium.gg/) mods as `Author-ModName-Version`, for example `Azumatt-AAA_Crafting-2.1.6` for [this mod](https://thunderstore.io/c/valheim/p/Azumatt/AAA_Crafting/). Prefix a mod with `hexium:` to download it from Hexium only, otherwise Thunderstore is tried first. Setting it automatically enables BepInEx. |               |
 | BETA               | Specifies a Steam beta branch to install (e.g., default_old). Set to public for stable branch.                                                                                                                          | public        |
 | UPDATE_ON_START    | Runs the server update when the container starts. The server is always installed on first start.                                                                                                               | false         |
-| SIMULATION_DISTANCE                   | Simulation distance sets how many zones around each player are actively simulated (creatures, physics, spawns, crafting stations), and the server's value is the maximum players can set in their own game settings.                                                                                                                                                                                                                | 2              |
+| SIMULATION_DISTANCE | Sets how many zones around each player are actively simulated (creatures, physics, spawns, crafting stations). The server's value is the maximum players can set in their own game settings.                                               | 2             |
 
 ## Developer information
 
